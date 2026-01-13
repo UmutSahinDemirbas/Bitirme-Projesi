@@ -1,0 +1,29 @@
+[
+    
+    {
+        "gecisTuruIsmi" : "Ösym Puanına Göre Yatay Geçiş",
+        "sartlarYonetmelik": "[(Adayın ÖSYM puanı - Bölüm ÖSYM taban puanı) x 100] / Bölüm ÖSYM taban puanı"
+    },
+    {
+        "gecisTuruIsmi" : "Kurumlararası Başarıya Dayalı Yatay Geçiş",
+        "sartlarYonetmelik": "(Ağırlıklı genel not ortalaması x 0,4) + (ÖSYM yerleştirme puanı x 0,6)"
+    },
+    {
+        "gecisTuruIsmi" : "Kurumiçi Başarıya Dayalı Yatay Geçiş",
+        "sartlarYonetmelik": "(Ağırlıklı genel not ortalaması x 0,4) + (ÖSYM yerleştirme puanı x 0,6)"
+    },
+    {
+        "gecisTuruIsmi" : "Yurtdışı Başarıya Dayalı Yatay Geçiş",
+        "sartlarYonetmelik": "T.C. vatandaşı olmalı. (Ağırlıklı genel not ortalaması x 0,4) + (ÖSYM yerleştirme puanı x 0,6)"
+    },
+  
+    {
+        "gecisTuruIsmi" : "Dgs İle Geçiş",
+        "sartlarYonetmelik": ""
+    }
+    
+
+   
+
+]
+   
